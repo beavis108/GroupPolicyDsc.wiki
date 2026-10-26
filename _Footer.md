@@ -1,0 +1,1 @@
+GroupPolicyDsc v1.0.0 - [Change log](https://github.development.tega.intranetbw.de/ChristophMeyer/GroupPolicyDsc/blob/main/CHANGELOG.md) - [Report an issue](https://github.development.tega.intranetbw.de/ChristophMeyer/GroupPolicyDsc/issues/new/choose)
